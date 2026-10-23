@@ -13,17 +13,7 @@
 		<GenerateDependencyFile>false</GenerateDependencyFile>
 	</PropertyGroup>
 	<ItemGroup>
-	  <Reference Include="0Harmony">
-	    <HintPath>..\..\..\..\..\workshop\content\294100\2009463077\1.7\Assemblies\0Harmony.dll</HintPath>
-	    <Private>False</Private>
-	  </Reference>
-	  <Reference Include="Assembly-CSharp">
-	    <HintPath>..\..\..\Assembly-CSharp.dll</HintPath>
-	    <Private>False</Private>
-	  </Reference>
-	  <Reference Include="UnityStubs">
-	    <HintPath>..\..\..\UnityStubs.dll</HintPath>
-	    <Private>False</Private>
-	  </Reference>
+		<PackageReference Include="Krafs.Rimworld.Ref" Version="1.7.4985-unstable" />
+		<PackageReference Include="Lib.Harmony.Ref" Version="3.0.0-rc.3" />
 	</ItemGroup>
 </Project>
